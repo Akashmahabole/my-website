@@ -1,13 +1,78 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My First Styled Page</title>
-  <!-- Linking the CSS file -->
-  <link rel="stylesheet" type="text/css" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f5f7fa;
+    }
+    header {
+      background: linear-gradient(135deg, #4b6cb7, #182848);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 48px;
+      font-weight: 600;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 28px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      background: #182848;
+      color: white;
+      font-size: 14px;
+    }
+  </style>
 </head>
 <body>
-  <h1>Welcome to My Web Page</h1>
-  <p>This is my First   HTML page with CSS styling.</p>
+  <header>
+    <h1>Welcome to My Modern Website</h1>
+    <p>Clean • Simple • Professional</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>About This Page</h2>
+      <p>
+        This is a beautifully styled modern web page template. You can use it for
+        your personal website, portfolio, or any project. Feel free to edit the
+        content as you like!
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 My Modern Website — Created by You
+  </footer>
 </body>
 </html>
 
